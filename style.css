@@ -97,3 +97,7 @@ footer p:first-child { margin-top: 0; }
   h1 { font-size: 1.6rem; }
   ul.directory { grid-template-columns: 1fr; }
 }
+
+/* Q&A block */
+.qa-list dd { margin: 0.2rem 0 0.8rem 0; }
+.qa-list dt { margin-top: 0.6rem; }

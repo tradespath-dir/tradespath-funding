@@ -1,0 +1,27 @@
+# Trades Path Funding
+
+> Grants, loans, scholarships and bursaries for apprentices, trades students, gap-year and alternative-path learners. Every entry is checked against the official program page. A sister site to the Trades Path apprenticeship directory.
+
+Trades Path Funding does not take applications or payments, and never charges to find funding. Official programs are free to apply to. Amounts and deadlines change; always confirm with the official program.
+
+## Funding programs
+
+- [Alberta High School Apprenticeship Scholarships](https://tradespath-dir.github.io/tradespath-funding/funding/alberta-high-school-apprenticeship-scholarships.html)
+- [BC apprentice funding: WorkBC Apprentice Services and pre-apprentice loans](https://tradespath-dir.github.io/tradespath-funding/funding/bc-apprentice-financial-supports.html)
+- [Canada Student Grant for full-time students](https://tradespath-dir.github.io/tradespath-funding/funding/canada-student-grant-full-time.html)
+- [Federal money for apprentices (Canada)](https://tradespath-dir.github.io/tradespath-funding/funding/federal-apprentice-supports.html)
+- [Manitoba apprentice funding: tuition, training allowances and bursaries](https://tradespath-dir.github.io/tradespath-funding/funding/manitoba-apprentice-financial-supports.html)
+- [Nova Scotia apprentice grants: $1,000 tools grant, $750 progression, $2,000 completion](https://tradespath-dir.github.io/tradespath-funding/funding/nova-scotia-apprentice-grants.html)
+- [NWT Student Financial Assistance and apprentice supports](https://tradespath-dir.github.io/tradespath-funding/funding/nwt-student-financial-assistance.html)
+- [Ontario apprentice grants: Tools Grant, Completion Bonus, Development Benefit](https://tradespath-dir.github.io/tradespath-funding/funding/ontario-apprentice-financial-supports.html)
+- [Oregon Child Care for Construction: child-care help for apprentices](https://tradespath-dir.github.io/tradespath-funding/funding/oregon-child-care-for-construction.html)
+- [Saskatchewan Apprenticeship Training Allowance ($200 to $250 a week) and apprentice supports](https://tradespath-dir.github.io/tradespath-funding/funding/saskatchewan-apprenticeship-training-allowance.html)
+- [Saskatchewan Youth Apprenticeship Industry Scholarships ($1,000)](https://tradespath-dir.github.io/tradespath-funding/funding/saskatchewan-youth-apprenticeship-scholarships.html)
+- [Pell Grants for trade school and Workforce Pell (US, 2026-27)](https://tradespath-dir.github.io/tradespath-funding/funding/us-pell-grants-trades.html)
+- [Washington child care help for apprentices (Working Connections)](https://tradespath-dir.github.io/tradespath-funding/funding/washington-apprentice-child-care.html)
+
+## Other pages
+
+- [About and methodology](https://tradespath-dir.github.io/tradespath-funding/about.html)
+- [Affiliate disclosure](https://tradespath-dir.github.io/tradespath-funding/affiliate-disclosure.html)
+- [Trades Path apprenticeship directory (sister site)](https://tradespath-dir.github.io/tradespath/)
